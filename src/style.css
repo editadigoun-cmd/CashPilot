@@ -158,3 +158,22 @@ body{background:#f5f8f4;color:#102b20;font-family:'DM Sans',sans-serif;scrollbar
 .password-toggle{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:40px;height:40px;display:grid;place-items:center;border-radius:10px;background:transparent;color:#64776b;cursor:pointer}
 .password-toggle:hover{background:#edf6f0;color:var(--cp-green)}
 .password-toggle:focus-visible{outline:2px solid var(--cp-green);outline-offset:1px}
+
+.gps-button{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:12px 14px;margin:9px 0;border:1px solid #cfe6d7;border-radius:11px;background:#eff8f1;color:#087a4b;font-size:12px;font-weight:800}
+.gps-button:disabled{opacity:.6}
+.gps-coordinates{display:block;margin:3px 0 10px;color:#708178;font-size:10px}
+.nearby-entry{margin-top:20px;padding-top:17px;border-top:1px solid #e8eee9;text-align:center}
+.nearby-entry>span{display:block;color:#718078;font-size:11px;margin-bottom:8px}
+.nearby-entry>button{padding:10px 14px;border-radius:11px;background:#fff8df;color:#886b0b;font-size:12px;font-weight:800}
+.nearby-entry>small{display:block;margin-top:8px;color:#a15d35;font-size:11px}
+.nearby-results{margin-top:14px;padding:13px;border:1px solid #e3ebe4;border-radius:14px;background:#fbfdfb}
+.nearby-results-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;color:#173b29;font-size:12px}
+.nearby-results-head button{background:transparent;color:#087a4b;font-weight:700}
+.nearby-branch{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid #edf1ed}
+.nearby-branch b,.nearby-branch small{display:block}
+.nearby-branch b{font-size:12px;color:#183a2a}
+.nearby-branch small{margin-top:3px;color:#829087;font-size:10px}
+.nearby-active{padding:5px 9px;border-radius:20px;background:#e5f6e9;color:#138049;font-size:10px;font-weight:800}
+.nearby-inactive{width:8px;height:8px;border-radius:50%;background:#d5ddd7}
+.branch-actions{display:flex;gap:6px}.branch-actions button{white-space:nowrap}.branch-actions .branch-gps{background:#eef7f0;color:#087a4b}
+@media(max-width:740px){.branch-actions{flex-direction:column}.branch-actions button{padding:8px 9px;font-size:10px}}
