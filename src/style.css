@@ -117,3 +117,38 @@ body{background:#f5f8f4;color:#102b20;font-family:'DM Sans',sans-serif;scrollbar
 .notification-item small{margin-top:4px;color:#77877d;line-height:1.45;font-size:11px}
 .side-logout{display:flex;align-items:center;gap:10px;width:100%;padding:11px 12px;margin-top:12px;border-radius:10px;background:#fff5ed;color:#a64a27;font-weight:700;text-align:left}
 @media(max-width:740px){.app-header{align-items:flex-start}.header-actions{gap:7px}.icon-action{min-height:40px;padding:0 10px;border-radius:12px}.logout-trigger span{display:none}.notification-panel{margin-top:-12px}.side-logout{display:none}}
+
+/* Dedicated notification center */
+.notifications-screen{max-width:980px;margin:4px auto 35px}
+.notifications-intro{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:25px 27px;margin-bottom:18px;border-radius:22px;background:linear-gradient(120deg,#075d3b,#0b8958);color:#fff;box-shadow:0 18px 38px #075d3b20}
+.notifications-intro span{font-size:10px;font-weight:800;letter-spacing:1.8px;color:#f6d65b}
+.notifications-intro h2{font:800 clamp(22px,3vw,30px) Manrope;margin:9px 0}
+.notifications-intro p{max-width:570px;margin:0;color:#d8eee4;line-height:1.6;font-size:13px}
+.notifications-summary{flex:0 0 100px;height:100px;border-radius:18px;background:#ffffff18;border:1px solid #ffffff35;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.notifications-summary b{font:800 32px Manrope;color:#ffdc58}.notifications-summary small{font-size:10px;color:#e4f4eb}
+.notifications-list{padding:20px;background:#fff;border:1px solid #e3ebe4;border-radius:20px;box-shadow:0 10px 30px #173c2508}
+.notifications-list-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.notifications-list-head h3{margin:0;font:800 18px Manrope;color:#143526}
+.notifications-list-head span{font-size:10px;color:#839188}
+.notification-card{display:flex;align-items:flex-start;gap:14px;padding:17px 3px;border-top:1px solid #edf1ed}
+.notification-symbol{width:43px;height:43px;flex:0 0 43px;border-radius:14px;display:grid;place-items:center;background:#eef7f1;color:#087a4b}
+.notification-symbol svg{width:20px;height:20px}
+.notification-card>div:nth-child(2){flex:1;min-width:0}
+.notification-card small{font-size:9px;letter-spacing:1.1px;font-weight:800;color:#819087}
+.notification-card h4{margin:5px 0;font:800 15px Manrope;color:#173629}
+.notification-card p{margin:0;color:#687a70;font-size:12px;line-height:1.55}
+.notification-card time{display:block;margin-top:8px;color:#9aa69f;font-size:10px}
+.notification-card.warning .notification-symbol{background:#fff7df;color:#a47a09}
+.notification-card.success .notification-symbol{background:#eaf7ee;color:#14834e}
+.notification-status{white-space:nowrap;padding:6px 9px;border-radius:20px;background:#fff6dc;color:#97720b;font-size:9px;font-weight:800}
+.notification-card.success .notification-status{background:#eaf7ee;color:#16804d}
+.notification-action{padding:9px 12px;border-radius:10px;background:#eaf6ee;color:#087a4b;font-size:11px;font-weight:800}
+.notifications-empty{padding:45px 15px;text-align:center}
+.notifications-empty>div{width:58px;height:58px;margin:0 auto 13px;border-radius:18px;background:#eaf6ee;color:#087a4b;display:grid;place-items:center}
+.notifications-empty svg{width:26px;height:26px}
+.notifications-empty h3{margin:0 0 7px;color:#18382a;font:800 18px Manrope}
+.notifications-empty p{max-width:390px;margin:auto;color:#7c8b82;font-size:12px;line-height:1.6}
+.notifications-foot{display:flex;align-items:center;gap:9px;padding:14px 4px;color:#87958c;font-size:10px;line-height:1.5}
+.notifications-foot svg{width:17px;height:17px;color:#0a8050;flex:0 0 auto}
+@media(max-width:740px){.notifications-screen{margin:0 auto 20px}.notifications-intro{padding:20px;border-radius:19px}.notifications-summary{flex-basis:75px;height:75px}.notifications-summary b{font-size:25px}.notifications-list{padding:15px;border-radius:17px}.notification-card{gap:10px}.notification-symbol{width:38px;height:38px;flex-basis:38px}.notification-status{font-size:8px;padding:5px 7px}.notification-card h4{font-size:14px}.notification-card p{font-size:11px}.notification-action{padding:8px;font-size:10px}}
+@media(max-width:390px){.notifications-intro{align-items:flex-start}.notifications-summary{flex-basis:62px;height:65px}.notifications-summary small{font-size:8px}.notification-status{display:none}}
