@@ -17,11 +17,13 @@
     "react": "latest",
     "react-dom": "latest",
     "lucide-react": "latest",
-    "idb": "latest"
+    "idb": "latest",
+    "leaflet": "^1.9.4"
   },
   "devDependencies": {
     "wrangler": "latest",
     "@types/react": "latest",
-    "@types/react-dom": "latest"
+    "@types/react-dom": "latest",
+    "@types/leaflet": "^1.9.20"
   }
 }
