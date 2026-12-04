@@ -81,3 +81,8 @@ body{background:linear-gradient(145deg,#f5f8ff 0%,#edf2fa 55%,#f8faff 100%)}
 .day-overview-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px;padding-top:14px;border-top:1px solid #edf0f5}
 .day-overview-stats small{display:block;font-size:10px;color:#8996a9;margin-bottom:5px}.day-overview-stats b{font:700 13px Manrope}
 @media(max-width:740px){.day-start{margin:12px 0 25px;padding:23px 18px;border-radius:20px}.opening-grid{grid-template-columns:1fr;gap:12px;margin:20px 0}.day-overview{grid-template-columns:1fr}.day-overview-stats{grid-template-columns:repeat(2,1fr);row-gap:14px}.quick-head{align-items:flex-start;flex-direction:column}.forfait-action{width:100%}.report-filters{width:100%}.report-filters input,.report-filters select{flex:1;min-width:0}}
+
+.variance-line,.closure-result>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #edf0f5;color:#718096;font-size:12px}
+.variance-line b,.closure-result b{font:800 13px Manrope}
+.positive{color:#159765}.negative{color:#d34c4c}
+.closure-result{margin-top:18px}.closure-result h3{font-size:17px;margin-bottom:10px}
