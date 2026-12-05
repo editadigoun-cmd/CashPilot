@@ -688,3 +688,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--cp-yellow)!important;
  .auth-card input{min-height:54px!important}
  .auth-card .auth-submit{min-height:56px!important;margin-top:23px!important}
 }
+
+
+/* Hide the decorative auth showcase on mobile screens */
+@media(max-width:600px){.auth-showcase{display:none!important}.auth-layout{gap:0!important}}
