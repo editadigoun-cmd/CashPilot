@@ -549,3 +549,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--cp-yellow)!important;
 @media(prefers-reduced-motion:reduce){.showcase-orbit{animation:none}}
 /* Reduce explanatory copy density across app surfaces */
 .section-head>div>p,.welcome>div>p,.modal-intro{font-size:11px;color:#849489;line-height:1.4}
+
+/* Transparent account balance breakdown */
+.balance-table-head,.balance-row.balance-detail{display:grid;grid-template-columns:minmax(82px,1.25fr) minmax(54px,.8fr) minmax(58px,.9fr) minmax(60px,.9fr);align-items:center;gap:6px}
+.balance-table-head{padding:12px 0 8px;border-bottom:1px solid #e8eee8;color:#829186;font-size:10px;font-weight:800}
+.balance-row.balance-detail{padding:13px 0;font-size:11px}
+.balance-row.balance-detail>span:first-child{font-weight:700;color:#345542}
+.balance-row.balance-detail>span:not(:first-child),.balance-row.balance-detail strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.balance-row.balance-detail strong{font-size:11px;color:#173c2b}
+.balance-row.balance-detail .positive{color:#087a4b}
+.balance-row.balance-detail .negative{color:#b26a18}
+@media(max-width:420px){.balance-table-head,.balance-row.balance-detail{grid-template-columns:minmax(70px,1.15fr) minmax(48px,.75fr) minmax(54px,.85fr) minmax(56px,.9fr);gap:4px}.balance-table-head{font-size:9px}.balance-row.balance-detail{font-size:10px}.balance-row.balance-detail strong{font-size:10px}}
