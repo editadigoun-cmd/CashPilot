@@ -1,6 +1,9 @@
-import React from 'react';
+import React,{useEffect,useState} from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
 import './style.css';
 if ('serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);
+function LaunchScreen({onReady}:{onReady:()=>void}){useEffect(()=>{const id=window.setTimeout(onReady,1450);return()=>window.clearTimeout(id)},[onReady]);return <div className="launch-screen"><div className="launch-orb launch-orb-one"/><div className="launch-orb launch-orb-two"/><div className="launch-brand"><div className="launch-logo"><WalletMark/></div><div>Cash<span>Pilot</span></div></div><div className="launch-core"><div className="launch-ring launch-ring-a"/><div className="launch-ring launch-ring-b"/><div className="launch-center">CP</div></div><div className="launch-caption">LE PILOTAGE DE VOTRE ACTIVITÉ</div><div className="launch-progress"><i/></div><div className="launch-foot">SÉCURISÉ · SYNCHRONISÉ · PRÊT</div></div>}
+function WalletMark(){return <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H20v15H6.5A2.5 2.5 0 0 1 4 16.5z" fill="none" stroke="currentColor" strokeWidth="1.8"/><path d="M4 7h13a3 3 0 0 1 3 3v2h-5a2 2 0 0 0 0 4h5" fill="none" stroke="currentColor" strokeWidth="1.8"/><circle cx="15.5" cy="14" r="1" fill="currentColor"/></svg>}
+function Root(){const[ready,setReady]=useState(false);const done=React.useCallback(()=>setReady(true),[]);return ready?<App/>:<LaunchScreen onReady={done}/>}
+createRoot(document.getElementById('root')!).render(<React.StrictMode><Root /></React.StrictMode>);
