@@ -261,3 +261,43 @@ input:focus,select:focus,textarea:focus{outline:0;border-color:#8eafff!important
 .launch-caption{margin-top:40px;font-size:9px;letter-spacing:2.4px;color:#9db2d8;font-weight:800}.launch-progress{width:150px;height:3px;margin-top:25px;background:rgba(255,255,255,.1);border-radius:4px;overflow:hidden}.launch-progress i{display:block;height:100%;width:40%;border-radius:4px;background:linear-gradient(90deg,#6e8fff,#75e0df);animation:launchLoad 1.35s ease-in-out forwards}.launch-foot{position:absolute;bottom:7%;font-size:8px;letter-spacing:1.7px;color:#647b9f}
 @keyframes launchSpin{to{transform:rotate(360deg)}}@keyframes launchLoad{from{width:0}to{width:100%}}@keyframes launchDrift{50%{transform:translate(20px,24px) scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.launch-screen *{animation:none!important}}
+
+/* CashPilot brand lock: green + yellow only, no blue accents */
+:root{--cp-ink:#102b20;--cp-muted:#718579;--cp-line:#e1ebe4;--cp-blue:#087a4b;--cp-violet:#e3ad18}
+.primary,.onboarding-next{background:linear-gradient(120deg,#087a4b,#0b8b56)!important;box-shadow:0 9px 24px rgba(8,122,75,.24)!important}
+input:focus,select:focus,textarea:focus{border-color:#e3ad18!important;box-shadow:0 0 0 4px rgba(244,197,66,.16)!important}
+.auth-wrap{background:radial-gradient(ellipse at 15% 10%,rgba(8,122,75,.13),transparent 36%),radial-gradient(ellipse at 90% 90%,rgba(244,197,66,.13),transparent 35%),#f4f8f4}
+.auth-card{box-shadow:0 28px 90px rgba(16,43,32,.12)!important}
+.auth-brand .logo,.onboarding-top .logo,.launch-logo{background:linear-gradient(145deg,#087a4b,#0b8958)!important;box-shadow:0 8px 24px rgba(8,122,75,.28)!important}
+.onboarding-screen{background:radial-gradient(ellipse at 50% 40%,#173c2b 0%,#102b20 48%,#071a12 100%)}
+.onboarding-screen:before{background:radial-gradient(circle,rgba(8,137,84,.27),transparent 68%)}
+.onboarding-screen:after{background:radial-gradient(circle,rgba(227,173,24,.17),transparent 68%)}
+.onboard-glow{background:rgba(8,137,84,.22)}
+.onboard-orbit{border-color:rgba(203,232,211,.15)}
+.onboard-label{color:#f6d65b}.onboard-total small{color:#d4e6d9}
+.onboard-chart i{background:linear-gradient(180deg,#f6d65b,#0b8958)}
+.onboard-card-foot{color:#c1d5c7}.onboard-card-foot b{color:#f6d65b}
+.onboard-float,.onboard-transaction,.onboard-insight{background:rgba(16,43,32,.9);border-color:rgba(255,255,255,.17)}
+.onboard-float small,.onboard-transaction small,.onboard-insight small{color:#b3c8b8}
+.onboard-icon,.onboard-tx-icon,.onboard-insight>span{background:rgba(244,197,66,.16);color:#f6d65b}
+.onboard-float>i,.onboard-check,.onboard-transaction strong,.onboard-secure svg{color:#f6d65b}
+.onboard-check{background:#087a4b;color:#fff}
+.onboard-wallet{background:linear-gradient(145deg,rgba(8,137,84,.42),rgba(244,197,66,.12));box-shadow:0 22px 70px rgba(8,122,75,.28),inset 0 1px rgba(255,255,255,.2);color:#f6e7ad}
+.onboard-wallet span{color:#f6d65b}
+.onboard-ring{background:conic-gradient(from 35deg,#087a4b,#f4c542,#8bc69e,#087a4b);box-shadow:0 0 75px rgba(8,122,75,.24)}
+.onboard-ring-inner{background:#102b20;color:#f4f7e9}.onboard-ring-inner small{color:#c4d8c8}
+.onboarding-kicker{color:#f6d65b}.onboarding-kicker span{color:#9db7a4}
+.onboarding-copy p{color:#c0d0c4}
+.onboarding-dots i{background:#476453}.onboarding-dots i.active{background:#f4c542}
+.onboarding-next{background:linear-gradient(120deg,#087a4b,#0b8b56)!important;box-shadow:0 9px 28px rgba(8,122,75,.3)!important}
+.launch-screen{background:radial-gradient(ellipse at 50% 45%,#173c2b 0%,#102b20 48%,#071a12 100%)}
+.launch-orb-one{background:radial-gradient(circle,rgba(8,137,84,.28),transparent 70%)}
+.launch-orb-two{background:radial-gradient(circle,rgba(244,197,66,.17),transparent 70%)}
+.launch-brand span{color:#f6d65b}
+.launch-ring{border-color:rgba(203,232,211,.2)}
+.launch-ring-a{border-top-color:#f4c542;border-right-color:#0b8958}
+.launch-ring-b{border-bottom-color:#f8df82;border-left-color:#62b889}
+.launch-center{background:linear-gradient(145deg,rgba(8,137,84,.32),rgba(244,197,66,.08));box-shadow:0 0 65px rgba(8,122,75,.28),inset 0 1px rgba(255,255,255,.22)}
+.launch-caption{color:#c0d4c5}
+.launch-progress i{background:linear-gradient(90deg,#087a4b,#f4c542)}
+.launch-foot{color:#91aa98}
